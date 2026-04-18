@@ -1,4 +1,4 @@
-# NYC Uber Data Pipeline & Analytics Dashboard
+# NYC Uber Data Pipeline & Analytics 
 
 ## Overview
 
