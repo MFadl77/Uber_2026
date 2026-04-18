@@ -20,7 +20,7 @@ The pipeline is designed to scale easily beyond the sample size without architec
 
 ---
 
-## Star Schema
+## Schema
 
 ![Schema](images/SCHEMA.png)
 
